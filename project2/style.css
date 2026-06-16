@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+.calculator {
+    width: 360px;
+    background-color: #1e293b;
+    border-radius: 24px;
+    padding: 24px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.4);
+    border: 1px solid #334155;
+}
+
+/* Display Outputs Screen Layout */
+.display {
+    background-color: #0f172a;
+    border-radius: 16px;
+    padding: 20px;
+    text-align: right;
+    margin-bottom: 24px;
+    min-height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    word-wrap: break-word;
+    word-break: break-all;
+    border: 1px solid #1e293b;
+}
+
+.previous-operand {
+    color: #64748b;
+    font-size: 1.1rem;
+}
+
+.current-operand {
+    color: #f8fafc;
+    font-size: 2.4rem;
+    font-weight: 600;
+}
+
+/* Layout Button Keyboard Design Grid */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+button {
+    border: none;
+    background-color: #334155;
+    color: #f8fafc;
+    font-size: 1.4rem;
+    font-weight: 500;
+    padding: 18px 0;
+    border-radius: 14px;
+    cursor: pointer;
+    user-select: none;
+    transition: all 0.1s ease;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+button:hover {
+    background-color: #475569;
+}
+
+/* Highlight Adjustments Enhancements Layout Rules */
+.span-two {
+    grid-column: span 2;
+}
+
+.btn-operator {
+    background-color: #0284c7;
+    color: #ffffff;
+}
+.btn-operator:hover {
+    background-color: #38bdf8;
+}
+
+.btn-clear {
+    background-color: #ef4444;
+    color: #ffffff;
+}
+.btn-clear:hover {
+    background-color: #f87171;
+}
+
+.btn-delete {
+    background-color: #b45309;
+    color: #ffffff;
+}
+.btn-delete:hover {
+    background-color: #f59e0b;
+}
+
+.btn-equals {
+    background-color: #10b981;
+    color: #ffffff;
+}
+.btn-equals:hover {
+    background-color: #34d399;
+}

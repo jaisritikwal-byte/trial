@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeAlpha - Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Interactive Image Gallery</h1>
+        <div class="filter-buttons">
+            <button class="btn active" onclick="filterGallery('all')">Show All</button>
+            <button class="btn" onclick="filterGallery('nature')">Nature</button>
+            <button class="btn" onclick="filterGallery('architecture')">Architecture</button>
+            <button class="btn" onclick="filterGallery('animals')">Animals</button>
+        </div>
+    </header>
+
+    <main class="gallery-container">
+        <div class="gallery-item nature" onclick="openLightbox(0)">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="Valley Mountain River">
+            <div class="overlay"><span>Nature View</span></div>
+        </div>
+        <div class="gallery-item architecture" onclick="openLightbox(1)">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=80" alt="Modern Skyscraper">
+            <div class="overlay"><span>Skyscraper</span></div>
+        </div>
+        <div class="gallery-item animals" onclick="openLightbox(2)">
+            <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=600&q=80" alt="Majestic Lion">
+            <div class="overlay"><span>Lion</span></div>
+        </div>
+        <div class="gallery-item nature" onclick="openLightbox(3)">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=80" alt="Foggy Forest">
+            <div class="overlay"><span>Misty Forest</span></div>
+        </div>
+        <div class="gallery-item architecture" onclick="openLightbox(4)">
+            <img src="https://images.unsplash.com/photo-1449034446853-66c86144b0ad?auto=format&fit=crop&w=600&q=80" alt="Golden Gate Bridge">
+            <div class="overlay"><span>Golden Gate</span></div>
+        </div>
+        <div class="gallery-item animals" onclick="openLightbox(5)">
+            <img src="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?auto=format&fit=crop&w=600&q=80" alt="Cute Cat with Glasses">
+            <div class="overlay"><span>Cool Cat</span></div>
+        </div>
+    </main>
+
+    <div id="lightbox" class="lightbox">
+        <span class="close-btn" onclick="closeLightbox()">&times;</span>
+        <button class="nav-btn prev-btn" onclick="changeImage(-1)">&#10094;</button>
+        <div class="lightbox-content-wrapper">
+            <img id="lightbox-img" src="" alt="Enlarged View">
+            <div id="lightbox-caption"></div>
+        </div>
+        <button class="nav-btn next-btn" onclick="changeImage(1)">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
